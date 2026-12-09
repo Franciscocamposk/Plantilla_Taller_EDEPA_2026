@@ -1,0 +1,40 @@
+PROMPT PARA CREAR UN GENERADOR DE PRÁCTICAS
+
+Antes de enviar este texto a ChatGPT u otra IA:
+1. Adjunte generar_estadistica.py o generar_probabilidad.py como archivo base.
+2. Complete la información entre corchetes. Si algo no aplica, indíquelo.
+3. Envíe el prompt y el archivo base. No comparta listas reales ni nombres de estudiantes.
+
+-------------------- INICIO DEL PROMPT --------------------
+
+Actúa como especialista en didáctica, Python y LaTeX. Usa el archivo Python que adjunto como base para construir un generador de prácticas sobre el siguiente tema. Primero examina el archivo y adapta su estructura al ejercicio solicitado.
+
+INFORMACIÓN DEL EJERCICIO
+- Tema: [escriba el tema].
+- Nivel educativo: [indique el nivel y los conocimientos previos].
+- Objetivo de aprendizaje: [describa lo que debe aprender el estudiante].
+- Contexto y unidades: [describa situaciones apropiadas y las unidades, si corresponden].
+- Cantidad y tipo de preguntas: [describa las preguntas y los incisos].
+- Datos que cambian entre estudiantes y sus rangos: [indique los datos, rangos y restricciones].
+- Forma de la solución: [explique el procedimiento, criterios, redondeo o unidades esperados].
+- Columnas de la hoja de respuestas: [indique los resultados que necesita el docente].
+- Requisitos adicionales: [indique cualquier otra condición; si no hay, escriba ninguno].
+
+Si falta información indispensable para crear ejercicios correctos, haz preguntas concretas antes de generar el código. Si tomas alguna decisión razonable por falta de un detalle no esencial, explica brevemente tu suposición.
+
+REQUISITOS DEL GENERADOR
+1. Entrega un único archivo .py completo e independiente, con la plantilla LaTeX/Jinja2 dentro del mismo archivo. No dependas de otros generadores ni de una plantilla .tex externa.
+2. Mantén la interfaz para seleccionar un archivo Excel con la columna Nombre. Genera datos personalizados para cada estudiante y omite filas sin nombre.
+3. Produce dos PDF: uno de prácticas y otro de soluciones con procedimientos. Incluye al comienzo de las soluciones una hoja de respuestas para el docente.
+4. Genera los datos y las respuestas a partir de los mismos valores. Aplica correctamente las restricciones, unidades, convenciones y el redondeo del tema. Si la pregunta admite respuestas abiertas, incluye criterios de evaluación o ejemplos apropiados.
+5. Conserva una semilla reproducible e inclúyela en las soluciones. Escapa los caracteres especiales de LaTeX en los nombres y demás textos variables.
+6. Evita dependencias adicionales cuando sea posible. Indica los paquetes de Python y LaTeX que se necesitan. Si ocurre un error al compilar, informa del error en lugar de anunciar que el PDF se generó correctamente.
+7. Usa un nombre y una carpeta de salida propios para no sobrescribir los documentos de los generadores originales.
+
+ENTREGA Y COMPROBACIÓN
+- Proporciona el código completo, sin fragmentos omitidos, e indica cómo guardarlo y ejecutarlo.
+- Incluye una comprobación con datos ficticios para al menos tres estudiantes y explica cómo revisar que cada práctica, solución y hoja de respuestas coincidan.
+- Comprueba casos límite relevantes, la reproducibilidad con la misma semilla y la compilación de los dos PDF. No afirmes haber ejecutado pruebas que no hayas realizado; si no puedes ejecutarlas, proporciona los pasos para hacerlas.
+- Explica brevemente qué partes del código se pueden modificar para cambiar los contextos, las preguntas y los cálculos.
+
+--------------------- FIN DEL PROMPT ---------------------
